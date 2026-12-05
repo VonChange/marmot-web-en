@@ -41,7 +41,7 @@
                     platform: "Android TV / TV boxes",
                     description: "Browse the web on your TV. Use Browser Remote in the Marmot TV Remote mobile app to move the pointer, type, open links and control video playback on supported websites.",
                     download: "Download TV Browser (APK)",
-                    architecture: "On the GitHub release page, choose the 32-bit (v7a) or 64-bit (v8a) APK that matches your TV.",
+                    architecture: "Smaller APKs for specific TV architectures",
                     tip: "Connect your phone and TV to the same Wi-Fi network. Open Marmot TV Browser on your TV, then open Browser Remote in the mobile app and select your TV."
                 },
                 trust: {
@@ -144,7 +144,7 @@
                     platform: "适用于 Android TV 和电视盒子",
                     description: "在电视大屏上浏览网页，配合手机 App 的「浏览器遥控」，即可移动光标、输入文字、打开链接，还可遥控部分网站的视频播放。",
                     download: "下载大屏浏览器（APK）",
-                    architecture: "请在 GitHub 发布页选择适合电视的 32 位（v7a）或 64 位（v8a）安装包。",
+                    architecture: "按电视架构下载更小的安装包",
                     tip: "手机与电视需连接同一 Wi-Fi。先在电视上打开土拨鼠大屏浏览器，再进入手机 App 的「浏览器遥控」，选择电视即可连接。"
                 },
                 trust: {
@@ -247,7 +247,7 @@
                     platform: "Android TV・TV ボックス対応",
                     description: "テレビの大画面でウェブを楽しめます。スマホアプリの「ブラウザリモコン」で、ポインターの移動、文字入力、リンクを開く操作ができます。対応サイトでは動画の再生も操作できます。",
                     download: "テレビ用ブラウザをダウンロード（APK）",
-                    architecture: "GitHub のリリースページで、お使いのテレビに合った 32 ビット（v7a）または 64 ビット（v8a）の APK を選んでください。",
+                    architecture: "テレビの CPU に合わせた小さい APK",
                     tip: "スマホとテレビを同じ Wi-Fi に接続してください。テレビで Marmot TV ブラウザを起動し、スマホアプリの「ブラウザリモコン」からテレビを選択すると接続できます。"
                 },
                 trust: {
@@ -350,7 +350,7 @@
                     platform: "Android TV 및 TV 박스 지원",
                     description: "TV의 큰 화면에서 웹을 이용하세요. 휴대폰 앱의 ‘브라우저 원격’ 기능으로 포인터 이동, 텍스트 입력, 링크 열기를 할 수 있으며, 지원되는 웹사이트에서는 동영상 재생도 제어할 수 있습니다.",
                     download: "TV 브라우저 다운로드 (APK)",
-                    architecture: "GitHub 릴리스 페이지에서 TV에 맞는 32비트(v7a) 또는 64비트(v8a) APK를 선택하세요.",
+                    architecture: "TV 아키텍처에 맞는 더 작은 APK",
                     tip: "휴대폰과 TV를 같은 Wi-Fi에 연결하세요. TV에서 Marmot TV 브라우저를 실행한 뒤, 휴대폰 앱의 ‘브라우저 원격’에서 TV를 선택하면 연결됩니다."
                 },
                 trust: {

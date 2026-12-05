@@ -42,9 +42,9 @@
   },
   "tvAppMarkdown": {
     "url32": "https://m.utao.tv/marmot/app/32/tv.md",
-    "version32": 3,
+    "version32": 4,
     "url64": "https://m.utao.tv/marmot/app/64/tv.md",
-    "version64": 3
+    "version64": 4
   },
   "video": {
     "versionCode": 2,
