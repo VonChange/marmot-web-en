@@ -10,6 +10,11 @@
     "detailText": "View Details"
   },
   "features": {
+    "remoteTvAccessEnabled": true
+  },
+  "remoteTvAccess": {
+    "baseUrl": "https://marmot.utao.tv",
+    "minBuild": 0
   },
   "remoteAccess": {
     "baseUrl": "https://bj.vonchange.com"
