@@ -7,6 +7,17 @@
     "content": "",
     "forceShow": false
   },
+  "android": {
+    "buildNumber": 10,
+    "versionName": "2026.12.10",
+    "playStoreUrl": "https://play.google.com/store/apps/details?id=com.vonchange.marmot.adb",
+    "forceUpdate": false,
+    "announcement": {
+      "title": "Marmot ADB Update Available",
+      "content": "Bug fixes and improvements.",
+      "forceShow": false
+    }
+  },
   "ios": {
     "buildNumber": 2,
     "versionName": "2026.11.16",
